@@ -1,5 +1,6 @@
 package projeto;
 
+//enum das politicas de credito
 public enum PoliticaCredito {
     Politica_1("Inadimplência"),
     Politica_2("Score Insuficiente"),

@@ -1,0 +1,1001 @@
+id,Nome,Idade,Resultado,PoliticaAplicada,Motivo
+1,Norean Agate,33,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+2,Gherardo MacIlwrick,22,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+3,Vonni McCrie,41,Reprovado,Relacionamento Insuficiente,Cliente possui menos de 6 meses de relacionamento
+4,Beau Spring,58,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+5,Tad Leary,55,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+6,Monah Slegg,64,Aprovado,Aprovado,Cliente aprovado!
+7,Clevey Yule,24,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+8,Roy Mascall,35,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+9,Tiffani Rushton,33,Aprovado,Aprovado,Cliente aprovado!
+10,Briggs Chantree,64,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+11,Tressa Gerrill,68,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+12,Rowney Huggin,56,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+13,Lindsay Hynard,80,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+14,Wildon Asken,80,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+15,Aili Rembrandt,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+16,Stephi Scannell,63,Aprovado,Aprovado,Cliente aprovado!
+17,Natalie Duffrie,77,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+18,Malinde Blundan,54,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+19,Annis Quantrill,48,Aprovado,Aprovado,Cliente aprovado!
+20,Carroll Gillcrist,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+21,Olympie Dodge,37,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+22,Ahmad Bassil,26,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+23,Sara-ann Betteridge,45,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+24,Diena Emery,62,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+25,Silva Linebarger,52,Aprovado,Aprovado,Cliente aprovado!
+26,Brit Scorthorne,53,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+27,Bibi Pomeroy,69,Aprovado,Aprovado,Cliente aprovado!
+28,Giordano Ladds,42,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+29,Sally Chapple,59,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+30,Arda Colleymore,34,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+31,Dre Derx,76,Aprovado,Aprovado,Cliente aprovado!
+32,Zeb Blackbourn,56,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+33,Hilario Ream,22,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+34,Dal Simoncello,62,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+35,Hunfredo Loxly,23,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+36,Dory Nussii,32,Aprovado,Aprovado,Cliente aprovado!
+37,Milzie Casterot,24,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+38,Yvonne Fransinelli,37,Aprovado,Aprovado,Cliente aprovado!
+39,Freida Flatley,21,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+40,Reuven Duprey,50,Reprovado,Relacionamento Insuficiente,Cliente possui menos de 6 meses de relacionamento
+41,Dunn Okill,65,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+42,Early Treadger,72,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+43,Zsazsa De Angelo,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+44,Clare Stannah,46,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+45,Milli Grimes,59,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+46,Wesley Danbi,46,Aprovado,Aprovado,Cliente aprovado!
+47,Ara Chitter,43,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+48,Britta Jaouen,75,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+49,Ruttger Jobbins,62,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+50,Ermina Ragate,36,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+51,Carilyn Riping,48,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+52,Beniamino Kitchener,43,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+53,Margi Punt,61,Aprovado,Aprovado,Cliente aprovado!
+54,Randie Barlass,50,Aprovado,Aprovado,Cliente aprovado!
+55,Esme O'Flaherty,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+56,Vernen De la Yglesia,76,Aprovado,Aprovado,Cliente aprovado!
+57,Ava Bachman,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+58,Anders Grishechkin,71,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+59,Thalia Simond,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+60,Elly Klulisek,27,Aprovado,Aprovado,Cliente aprovado!
+61,Darrel Gaitley,52,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+62,Abbe Karpets,28,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+63,Yul De Lorenzo,58,Aprovado,Aprovado,Cliente aprovado!
+64,Livia Bonafacino,77,Aprovado,Aprovado,Cliente aprovado!
+65,Jackelyn Pettegree,64,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+66,Amaleta Kobierra,79,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+67,Heath Foley,80,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+68,Estevan Stoter,28,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+69,Nadia Higgen,25,Aprovado,Aprovado,Cliente aprovado!
+70,Isabel Teideman,33,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+71,Margarita Cords,72,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+72,Crichton Curme,61,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+73,Dolores Salvin,59,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+74,Casey Hannen,19,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+75,Laurence Leman,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+76,Ailey Reynault,57,Reprovado,Relacionamento Insuficiente,Cliente possui menos de 6 meses de relacionamento
+77,Cecilius Tregoning,58,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+78,Rickie Dublin,74,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+79,Reube Sproule,65,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+80,Franchot Kezor,68,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+81,Tremain Raigatt,28,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+82,Vittoria Abys,39,Aprovado,Aprovado,Cliente aprovado!
+83,Sherry Jersh,68,Aprovado,Aprovado,Cliente aprovado!
+84,Cirilo Matovic,66,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+85,Oliy Adair,37,Aprovado,Aprovado,Cliente aprovado!
+86,Drake Rosenbarg,69,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+87,Justus Tough,43,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+88,Kristos Bertson,45,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+89,Bernadine Fusco,51,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+90,Tansy Packham,24,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+91,Farlie Willingale,78,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+92,Olia Scurrell,38,Aprovado,Aprovado,Cliente aprovado!
+93,Valdemar Echalie,77,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+94,Sanford Pacheco,63,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+95,Sarina Janczyk,77,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+96,Willy Bissatt,52,Aprovado,Aprovado,Cliente aprovado!
+97,Daron Oakden,38,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+98,Eunice Bradford,66,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+99,Aarika Black,64,Aprovado,Aprovado,Cliente aprovado!
+100,Romona Heading,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+101,Elsey Brownill,24,Aprovado,Aprovado,Cliente aprovado!
+102,Amelina Rattery,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+103,Sayers Akam,22,Aprovado,Aprovado,Cliente aprovado!
+104,Dorothy Pohling,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+105,Ganny Huggan,70,Aprovado,Aprovado,Cliente aprovado!
+106,Evey Brocks,36,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+107,Massimiliano Hammor,25,Aprovado,Aprovado,Cliente aprovado!
+108,Verene Scoines,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+109,Lexine Cyseley,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+110,Shirlene Czapla,55,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+111,Alex Liversage,38,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+112,Sallie Attreed,25,Aprovado,Aprovado,Cliente aprovado!
+113,Sashenka Fellgett,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+114,Berry Greasley,35,Aprovado,Aprovado,Cliente aprovado!
+115,Orelia Willman,50,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+116,Shel Adamek,27,Aprovado,Aprovado,Cliente aprovado!
+117,Pooh Cure,67,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+118,Charlean Wyett,21,Aprovado,Aprovado,Cliente aprovado!
+119,Derril Ivanets,70,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+120,Fowler Burg,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+121,Isidro Pevreal,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+122,Burt Puckring,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+123,Ericka Langelay,51,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+124,Wenonah Gratrex,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+125,Faustine Cota,46,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+126,Wilt Farnill,49,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+127,Bernadette Juzek,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+128,Joy Happer,54,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+129,Kit O'Brien,61,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+130,Aldo Catteroll,56,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+131,Rudy Gussie,77,Aprovado,Aprovado,Cliente aprovado!
+132,Roobbie Dallin,75,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+133,Leola Forsyth,65,Aprovado,Aprovado,Cliente aprovado!
+134,Daryl Didball,39,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+135,Shawn Goodwill,79,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+136,Thomasina Linthead,20,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+137,Ursa Reuble,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+138,Dael Limerick,34,Aprovado,Aprovado,Cliente aprovado!
+139,Min Ference,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+140,Keane Tomes,68,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+141,Marchall Worster,70,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+142,Elisabeth State,76,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+143,Kelsey Kuhl,79,Aprovado,Aprovado,Cliente aprovado!
+144,Turner Tonks,44,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+145,Peg Boij,19,Aprovado,Aprovado,Cliente aprovado!
+146,Jaymee Sherville,24,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+147,Brynne Beves,66,Aprovado,Aprovado,Cliente aprovado!
+148,Waly Nottram,73,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+149,Jeannette Heningham,40,Aprovado,Aprovado,Cliente aprovado!
+150,Christean Twinberrow,35,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+151,Gladi Manoch,21,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+152,Lauryn Wybrew,27,Aprovado,Aprovado,Cliente aprovado!
+153,Elspeth Wrench,56,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+154,Penni Brettor,63,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+155,Towney Varty,20,Aprovado,Aprovado,Cliente aprovado!
+156,Fenelia Finlason,46,Aprovado,Aprovado,Cliente aprovado!
+157,Raffarty Paireman,48,Reprovado,Relacionamento Insuficiente,Cliente possui menos de 6 meses de relacionamento
+158,Devlen Neilus,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+159,Emalee Cleeton,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+160,Tonia Flowith,71,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+161,Diena Caroline,54,Aprovado,Aprovado,Cliente aprovado!
+162,Rolf McKea,24,Aprovado,Aprovado,Cliente aprovado!
+163,Nowell Pacheco,25,Aprovado,Aprovado,Cliente aprovado!
+164,Allen Minors,58,Aprovado,Aprovado,Cliente aprovado!
+165,Chaunce Hoovart,47,Aprovado,Aprovado,Cliente aprovado!
+166,Gabie Ratnage,79,Aprovado,Aprovado,Cliente aprovado!
+167,Bendix Iannelli,46,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+168,Vita Stoppard,64,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+169,Lenard Vigors,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+170,Gabrila Ferson,56,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+171,Ian Fumagall,53,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+172,Rebecca Dunne,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+173,Filia Bewshaw,70,Aprovado,Aprovado,Cliente aprovado!
+174,Paule Ingall,66,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+175,Tiffie Braid,76,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+176,Krissie Llorente,24,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+177,Patricio Frail,59,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+178,Foster Saladin,65,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+179,Cicely Baillie,20,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+180,Sarita Sunnex,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+181,Elizabet Diddams,64,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+182,Ado Basnall,78,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+183,Jacquelyn Rudgard,74,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+184,Ingaborg Doxsey,52,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+185,Ingmar Willers,28,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+186,Kizzee Dybell,50,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+187,Salim Asson,22,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+188,Steffie Twiname,57,Aprovado,Aprovado,Cliente aprovado!
+189,Hagan Ostler,67,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+190,Karlotta Sibson,38,Aprovado,Aprovado,Cliente aprovado!
+191,Merill Anfosso,79,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+192,Orv Sorrill,71,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+193,Dmitri Bonnin,24,Aprovado,Aprovado,Cliente aprovado!
+194,Michelina McQuilliam,34,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+195,Reese Daout,76,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+196,Pyotr Bunhill,58,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+197,Hortense Rubenfeld,65,Aprovado,Aprovado,Cliente aprovado!
+198,Jesse Ackery,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+199,Neale Jeanel,21,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+200,Nahum Elstone,39,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+201,Allyce Elloit,65,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+202,Kellyann Assad,79,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+203,Candra Bruntjen,66,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+204,Milissent Ellingsworth,23,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+205,Miran McLurg,58,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+206,Marci Haydn,64,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+207,Vance Soigne,32,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+208,Mallory Graalmans,72,Aprovado,Aprovado,Cliente aprovado!
+209,Kira Leamy,41,Aprovado,Aprovado,Cliente aprovado!
+210,Mathe Devine,23,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+211,Hale Tolley,58,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+212,Derron Figgins,22,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+213,Conroy Zincke,73,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+214,Rhianon Wellesley,65,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+215,Tate Leggott,63,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+216,Nanni Geraldini,44,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+217,Dennet Paskins,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+218,Camellia Fulle,65,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+219,Edwina MacCurlye,36,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+220,Belita Krink,34,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+221,Melisande Pankhurst.,45,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+222,Aland Lawrence,58,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+223,Sibylla Letrange,37,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+224,Skipper Ardley,45,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+225,Lise Curman,32,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+226,Agnesse Benito,80,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+227,Jeanelle Espinosa,76,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+228,Giulio Boggish,31,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+229,Evania Eliasen,43,Aprovado,Aprovado,Cliente aprovado!
+230,Terrill Lamb-shine,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+231,Meyer Wasielewicz,43,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+232,Preston Weems,59,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+233,Nev Krolman,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+234,Malissia Gitsham,24,Aprovado,Aprovado,Cliente aprovado!
+235,Simonette Halsworth,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+236,Moore Keynd,77,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+237,Roley Borne,56,Aprovado,Aprovado,Cliente aprovado!
+238,Ignacius Seaton,58,Aprovado,Aprovado,Cliente aprovado!
+239,Wells Bolle,46,Aprovado,Aprovado,Cliente aprovado!
+240,Norby Blakesley,67,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+241,Dari Gibbetts,68,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+242,Giorgia Laste,26,Aprovado,Aprovado,Cliente aprovado!
+243,Ritchie Binnion,38,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+244,Agneta Klimschak,22,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+245,Stern Buddington,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+246,Adeline Gounod,24,Reprovado,Relacionamento Insuficiente,Cliente possui menos de 6 meses de relacionamento
+247,Beck Coolbear,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+248,Willem Basilio,31,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+249,Traver Luisetti,26,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+250,Kora Cattemull,43,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+251,Gasper Cubbino,68,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+252,Alta Mapledoram,46,Aprovado,Aprovado,Cliente aprovado!
+253,Leroi Pumphreys,56,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+254,Romeo Booij,28,Aprovado,Aprovado,Cliente aprovado!
+255,Annabel Rotlauf,77,Aprovado,Aprovado,Cliente aprovado!
+256,Nev Rubenfeld,50,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+257,Hirsch Mayall,51,Aprovado,Aprovado,Cliente aprovado!
+258,Domenico Nisuis,67,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+259,Kinnie Middleweek,21,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+260,Shep Mussolini,69,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+261,Carmelle Marikhin,43,Aprovado,Aprovado,Cliente aprovado!
+262,Kristofer Alpin,25,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+263,Claudian McGall,52,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+264,Chicky Yegorkov,27,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+265,Carolin Bernlin,72,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+266,Elsbeth Aldin,36,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+267,Aksel Blood,54,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+268,Laura Sevin,63,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+269,Taddeo Bayns,68,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+270,Hewitt Mattack,72,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+271,Pamelina McKune,68,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+272,Clarine Ridgeway,30,Reprovado,Relacionamento Insuficiente,Cliente possui menos de 6 meses de relacionamento
+273,Leslie Bloore,34,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+274,Barron Mackness,34,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+275,Oralie Juanico,41,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+276,Mitchell Tidmarsh,59,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+277,Gaelan Brockhouse,26,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+278,Trudey Gobel,25,Aprovado,Aprovado,Cliente aprovado!
+279,Gaby Druitt,37,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+280,Steward Sherratt,44,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+281,Gratiana Kornyshev,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+282,Flora Hargreave,38,Aprovado,Aprovado,Cliente aprovado!
+283,Isabella McFadin,28,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+284,Averil Ceillier,64,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+285,Durant Laurencot,68,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+286,Gerti Rosser,66,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+287,Ginni Ratke,44,Aprovado,Aprovado,Cliente aprovado!
+288,Neilla Mee,29,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+289,Rafe Whate,69,Aprovado,Aprovado,Cliente aprovado!
+290,Ernaline Calleja,25,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+291,Benni Renachowski,69,Aprovado,Aprovado,Cliente aprovado!
+292,Lorri Tookey,54,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+293,Marlene MacGrath,58,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+294,Lukas Akitt,75,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+295,Chic Papes,29,Aprovado,Aprovado,Cliente aprovado!
+296,Aubree Izzatt,63,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+297,Nevile Bayne,49,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+298,Carlyn Aynscombe,73,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+299,Peggie Barnfather,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+300,Korney Guiducci,33,Aprovado,Aprovado,Cliente aprovado!
+301,Constantino Whalebelly,49,Aprovado,Aprovado,Cliente aprovado!
+302,Clayson Mattiello,52,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+303,Cameron Trethowan,42,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+304,Mal McKearnen,64,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+305,Jannel Tomasutti,44,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+306,Liam Bachura,42,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+307,Colet Hold,49,Aprovado,Aprovado,Cliente aprovado!
+308,Rowena Fenech,51,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+309,Sher Lauga,71,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+310,Durant Cardnell,52,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+311,Aubrey Barnett,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+312,Geoffry Arckoll,39,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+313,Steffane Utteridge,19,Aprovado,Aprovado,Cliente aprovado!
+314,Eberhard Digan,23,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+315,Saundra Boseley,75,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+316,Noach Ceeley,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+317,Malanie Melloi,47,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+318,Alfy Phinn,59,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+319,Danny Basini-Gazzi,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+320,Merill Yurkov,80,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+321,Adelaida Castiglione,78,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+322,Meris MacCumeskey,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+323,Ashla Loxley,79,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+324,Denice Strahan,23,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+325,Arnuad Grand,25,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+326,Traci Rait,37,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+327,Mickie Orgee,57,Aprovado,Aprovado,Cliente aprovado!
+328,Elisabetta Tschiersch,75,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+329,Chase Costar,54,Aprovado,Aprovado,Cliente aprovado!
+330,Kurtis Leonardi,48,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+331,Karita Auston,37,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+332,Linus Carlile,22,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+333,Barnett Grime,64,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+334,Mendel Brimblecombe,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+335,Lindie Shulver,37,Aprovado,Aprovado,Cliente aprovado!
+336,Sibby Mainstone,32,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+337,Beckie Lyness,40,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+338,Wye Binyon,50,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+339,Agata Keets,27,Aprovado,Aprovado,Cliente aprovado!
+340,Brunhilda Joanaud,77,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+341,Eleonore McCaig,36,Aprovado,Aprovado,Cliente aprovado!
+342,Rahel Mixon,42,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+343,Nancy Wisbey,45,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+344,Donny Castanie,27,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+345,Nelson D'Emanuele,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+346,Janie Grastye,68,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+347,Wallache O'Sheeryne,65,Aprovado,Aprovado,Cliente aprovado!
+348,Adelice Scini,54,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+349,Clarke Joska,74,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+350,Ted Curado,62,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+351,Star Falck,63,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+352,Mar Di Bartolomeo,53,Aprovado,Aprovado,Cliente aprovado!
+353,Rhoda Harroll,48,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+354,Jay Euels,62,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+355,Barbabra Spellecy,72,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+356,Tudor Delooze,80,Aprovado,Aprovado,Cliente aprovado!
+357,Romeo O'Boyle,71,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+358,Brocky Farncombe,32,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+359,Kettie Spikins,52,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+360,Brendin Kondratenko,77,Aprovado,Aprovado,Cliente aprovado!
+361,Stephie Hazelhurst,33,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+362,Joshia Kaindl,29,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+363,Anne-corinne Scarlan,69,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+364,Gardie Elliston,76,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+365,Bride Gowry,75,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+366,Dianne Hamfleet,21,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+367,Alta McFetridge,64,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+368,Fleming Jiruch,54,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+369,Joela Vigars,26,Aprovado,Aprovado,Cliente aprovado!
+370,Hyacinth Hamlin,64,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+371,Ede Whittlesey,20,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+372,Travers Folder,46,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+373,Torey Litchmore,64,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+374,Crosby Salasar,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+375,Barbi Van Arsdalen,49,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+376,Benedicto Simoncello,61,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+377,Abeu O'Spillane,32,Aprovado,Aprovado,Cliente aprovado!
+378,Madelena Mac Giany,55,Aprovado,Aprovado,Cliente aprovado!
+379,Dyna Lougheid,30,Aprovado,Aprovado,Cliente aprovado!
+380,Catarina Cutten,77,Aprovado,Aprovado,Cliente aprovado!
+381,Allie Scurry,52,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+382,Abbi Shillam,80,Aprovado,Aprovado,Cliente aprovado!
+383,Cordey Rastrick,39,Aprovado,Aprovado,Cliente aprovado!
+384,Molli Lagde,46,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+385,Perla Beller,59,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+386,Tirrell Oulet,54,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+387,Lilias Jewell,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+388,Elisa Dieton,67,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+389,Kati Kropach,35,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+390,Lynn Snoad,64,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+391,Agneta Legge,62,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+392,Brewster Allon,64,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+393,Rhiamon Exell,51,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+394,Bear Boteman,59,Aprovado,Aprovado,Cliente aprovado!
+395,Romona Bareford,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+396,Trudie McOrkill,77,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+397,Cad Cromarty,27,Aprovado,Aprovado,Cliente aprovado!
+398,Carlynn Bater,46,Aprovado,Aprovado,Cliente aprovado!
+399,Zsa zsa Saket,29,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+400,Kleon Tinwell,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+401,Pascale Auten,73,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+402,Rufus Sturdgess,50,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+403,Wynn Harflete,53,Aprovado,Aprovado,Cliente aprovado!
+404,Gallard Illes,56,Aprovado,Aprovado,Cliente aprovado!
+405,August Kieran,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+406,Sallee Bulle,63,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+407,Doris Hardy,69,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+408,Archer McLanachan,46,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+409,Laurena Dufton,48,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+410,Pascal Hartropp,60,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+411,Kalina Bonny,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+412,Kelila Matuska,52,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+413,Clair Varren,57,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+414,Elroy Hicklingbottom,22,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+415,Vivien Rittmeyer,33,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+416,May Rue,39,Aprovado,Aprovado,Cliente aprovado!
+417,Reilly Dufton,35,Aprovado,Aprovado,Cliente aprovado!
+418,Doralin Sebborn,80,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+419,Susanna Clews,45,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+420,Rahal Dumsday,26,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+421,Tallie Patton,52,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+422,Mitchel Towne,70,Reprovado,Relacionamento Insuficiente,Cliente possui menos de 6 meses de relacionamento
+423,Editha Birtonshaw,62,Aprovado,Aprovado,Cliente aprovado!
+424,Brandy Kubin,32,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+425,Robers O'Cassidy,27,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+426,Raviv Speachley,38,Aprovado,Aprovado,Cliente aprovado!
+427,Blake Nettleship,43,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+428,Celinka Bengefield,50,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+429,Robin Lintall,35,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+430,Mead Beauly,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+431,Cleopatra Aleksandrikin,65,Aprovado,Aprovado,Cliente aprovado!
+432,Meredith Paulisch,62,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+433,Harriett Abelevitz,29,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+434,Alexis Hehir,31,Aprovado,Aprovado,Cliente aprovado!
+435,Querida Fasson,65,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+436,Nev Thornhill,65,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+437,Binky Penvarne,38,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+438,Shay Jedrychowski,46,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+439,Salmon Hallsworth,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+440,Gasparo De Normanville,60,Aprovado,Aprovado,Cliente aprovado!
+441,Gideon Ainscow,51,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+442,Julita Arnowicz,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+443,Bax Sculpher,38,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+444,Roze Chisholme,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+445,Elinore Karlolczak,34,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+446,Derry Kedwell,75,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+447,Creighton Dibbs,75,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+448,Fergus Martine,61,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+449,Abbi Griggs,72,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+450,Eolande Merrifield,59,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+451,Berta Luckhurst,37,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+452,Phil Cosgrive,68,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+453,Emelita Gandar,40,Aprovado,Aprovado,Cliente aprovado!
+454,Opalina Staneland,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+455,Pauletta Hobell,31,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+456,Amandy Prahm,20,Aprovado,Aprovado,Cliente aprovado!
+457,Sigrid Rookledge,26,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+458,Janeczka Gissing,66,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+459,Cherianne Blewmen,31,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+460,Margaretha Luisetti,35,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+461,Bernardina Harrhy,27,Aprovado,Aprovado,Cliente aprovado!
+462,Rozanne Tresvina,79,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+463,Lyndy Vell,34,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+464,Thomasine Axelbee,69,Reprovado,Relacionamento Insuficiente,Cliente possui menos de 6 meses de relacionamento
+465,Nert Tottman,70,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+466,Avril Buncombe,48,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+467,Kikelia Maving,21,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+468,Nye Tapson,35,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+469,Carny Ties,58,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+470,Timoteo Manston,74,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+471,Germayne Tolchar,77,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+472,Angelika Cruden,76,Aprovado,Aprovado,Cliente aprovado!
+473,Zach Bilbrey,65,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+474,Bing Glanfield,79,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+475,Tyler Lorkins,48,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+476,Roselle McQuaid,33,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+477,Estrella Hiseman,42,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+478,Sibyl Behrend,28,Aprovado,Aprovado,Cliente aprovado!
+479,Salvador Langmead,44,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+480,Marla Collumbine,74,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+481,Westbrook Midgley,75,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+482,Charline Kuschke,22,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+483,Eli Flobert,61,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+484,Murial Blockwell,46,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+485,Marilyn Haldon,23,Aprovado,Aprovado,Cliente aprovado!
+486,Othelia Kenneford,21,Aprovado,Aprovado,Cliente aprovado!
+487,Jim Cowdry,47,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+488,Margarethe Seage,57,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+489,Katharina Carluccio,75,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+490,Fran Whiting,55,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+491,Salomi Kinneir,21,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+492,Massimo Organer,44,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+493,Corey Ratlee,46,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+494,Janean Izzatt,58,Aprovado,Aprovado,Cliente aprovado!
+495,Bamby Exelby,78,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+496,Franni Gregersen,79,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+497,Dorotea Hanhard,61,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+498,Bartholemy Brookwell,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+499,Melloney Collecott,39,Aprovado,Aprovado,Cliente aprovado!
+500,Alexandra Gorioli,46,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+501,Alisa Doogood,41,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+502,Remy Gissing,44,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+503,Kailey Hughf,70,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+504,Cornela Jervoise,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+505,Denice Minnock,34,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+506,Malissia Vamplus,80,Aprovado,Aprovado,Cliente aprovado!
+507,Bobbie Hands,55,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+508,Bernette Debnam,28,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+509,Cirstoforo Rubin,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+510,Allene Belf,25,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+511,Ag Hacket,60,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+512,Shea Gergher,33,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+513,Andrej Tomsett,41,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+514,Stefano Tabourel,25,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+515,Melessa Oger,52,Aprovado,Aprovado,Cliente aprovado!
+516,Prinz Dodshon,29,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+517,Irv Belliveau,76,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+518,Lockwood Morrad,73,Aprovado,Aprovado,Cliente aprovado!
+519,Barnie Clancey,66,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+520,Ellerey Manion,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+521,Miriam Bourner,77,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+522,Dulcia Treweek,41,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+523,Katerina Macartney,70,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+524,Giulio Redgrave,31,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+525,Myrle Branthwaite,68,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+526,Maynard Lymbourne,43,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+527,Emmet Bloomfield,75,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+528,Harriette Winterbourne,78,Aprovado,Aprovado,Cliente aprovado!
+529,Danyette Crang,51,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+530,Fanchette Dotterill,73,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+531,Chere Onslow,76,Aprovado,Aprovado,Cliente aprovado!
+532,Marcelline Swiggs,78,Aprovado,Aprovado,Cliente aprovado!
+533,Fiann Howe,22,Aprovado,Aprovado,Cliente aprovado!
+534,Melodie Dobinson,71,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+535,Barthel Van den Broek,36,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+536,Hillard Trevains,76,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+537,Jodie Fairchild,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+538,Hillyer Thumann,26,Aprovado,Aprovado,Cliente aprovado!
+539,Vinny Bumby,50,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+540,Becky Kienle,22,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+541,Raynor Havard,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+542,Ximenes Saurat,20,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+543,Pamelina Laverock,63,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+544,Virgina Dows,49,Aprovado,Aprovado,Cliente aprovado!
+545,Lucienne Dalgleish,73,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+546,Odelle Cardall,20,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+547,Erl Macquire,24,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+548,Kaleena Spenton,80,Aprovado,Aprovado,Cliente aprovado!
+549,Koral Cristol,45,Aprovado,Aprovado,Cliente aprovado!
+550,Cele Bengtsen,69,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+551,Staffard Wolvey,54,Aprovado,Aprovado,Cliente aprovado!
+552,Nicolas MacCaffery,60,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+553,Odille Grishakin,24,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+554,Auberon Haizelden,46,Aprovado,Aprovado,Cliente aprovado!
+555,Thadeus McCarrell,67,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+556,Emilia Dyneley,66,Aprovado,Aprovado,Cliente aprovado!
+557,Beauregard Oneil,62,Aprovado,Aprovado,Cliente aprovado!
+558,Helge Gravatt,45,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+559,Kalil Buckenhill,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+560,Maegan Temple,70,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+561,Rhetta Dracksford,79,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+562,Farrah Weildish,32,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+563,Galvan Ashplant,23,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+564,Zach Lippiett,44,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+565,Butch Dun,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+566,Aurelea Beetham,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+567,Elora Salliss,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+568,Brnaby Duddin,28,Aprovado,Aprovado,Cliente aprovado!
+569,Bram Kevlin,77,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+570,Burch Pinard,21,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+571,Hollie Overstone,70,Aprovado,Aprovado,Cliente aprovado!
+572,Richard Sheaf,24,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+573,Che Burdus,39,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+574,Dukie Pherps,50,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+575,Joannes Mattusov,77,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+576,Phillipe Geerdts,33,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+577,Clyve Von Hindenburg,34,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+578,Lind Cobain,78,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+579,Gerry Monck,51,Aprovado,Aprovado,Cliente aprovado!
+580,Ranice Cridlon,33,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+581,Orelia Cardon,35,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+582,Natividad Mapples,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+583,Val Painter,56,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+584,Maurene Blackstock,71,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+585,Kristoffer Van Oord,41,Aprovado,Aprovado,Cliente aprovado!
+586,Rafaelita Crocroft,59,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+587,Aloin Lauchlan,41,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+588,Leonard Vassall,78,Aprovado,Aprovado,Cliente aprovado!
+589,Babs Sacco,69,Reprovado,Relacionamento Insuficiente,Cliente possui menos de 6 meses de relacionamento
+590,Broderick Fearnyhough,53,Aprovado,Aprovado,Cliente aprovado!
+591,Reider Dumphy,52,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+592,Lynette Zoanetti,69,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+593,Dukie Shakesbye,49,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+594,Salli Tearney,72,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+595,Carlyn Postin,73,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+596,Valaree Attkins,54,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+597,Tremaine Baldassi,31,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+598,Kermit Pamment,26,Aprovado,Aprovado,Cliente aprovado!
+599,Evy Cheal,52,Aprovado,Aprovado,Cliente aprovado!
+600,Jeanette Obert,57,Aprovado,Aprovado,Cliente aprovado!
+601,Gabriell Stockoe,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+602,Lesley Cool,73,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+603,Alica Zoellner,18,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+604,Emery Farnfield,60,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+605,Hillary Raphael,79,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+606,Estele Bance,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+607,Rana Worman,21,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+608,Donna McGlew,40,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+609,Portie Wellbelove,43,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+610,Bartel Ivie,62,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+611,Kaleb Grellier,40,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+612,Drew Dreigher,22,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+613,Leilah Furmenger,75,Aprovado,Aprovado,Cliente aprovado!
+614,Wilow Campbell-Dunlop,80,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+615,Giulietta Haley,46,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+616,Betsey OIlier,41,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+617,Carin Hilbourne,62,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+618,Staffard Lanbertoni,52,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+619,Kayley Briscow,79,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+620,Nicholas Davio,80,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+621,Marcellina Jerzykiewicz,39,Aprovado,Aprovado,Cliente aprovado!
+622,Chevalier Garnall,30,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+623,Midge Tweedell,49,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+624,Ollie Bell,54,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+625,Eberto Dingate,57,Aprovado,Aprovado,Cliente aprovado!
+626,Constantine Aronson,76,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+627,Tommi Thackwray,65,Aprovado,Aprovado,Cliente aprovado!
+628,Charlotta Greaterex,43,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+629,Fleur Blackway,62,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+630,Pammi Schelle,21,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+631,Jemie Nerval,32,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+632,Maddalena Carmody,29,Aprovado,Aprovado,Cliente aprovado!
+633,Eric Stephens,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+634,Sonnie Screeton,32,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+635,Lalo Denington,35,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+636,Stoddard Aysh,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+637,Cherish Crosetto,62,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+638,Andie Renehan,63,Aprovado,Aprovado,Cliente aprovado!
+639,Jan Inch,64,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+640,Alejandro Risdale,40,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+641,Gabbie Laxston,58,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+642,Marcia Whittek,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+643,Merlina Josephsen,76,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+644,Aveline Gokes,56,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+645,Jere Haddon,51,Aprovado,Aprovado,Cliente aprovado!
+646,Kathryn Wateridge,47,Aprovado,Aprovado,Cliente aprovado!
+647,Der Gealle,43,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+648,Devinne Seine,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+649,Salomi Lever,30,Aprovado,Aprovado,Cliente aprovado!
+650,Malvina Sperski,38,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+651,Deeann Shinner,55,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+652,Saw Tolhurst,45,Aprovado,Aprovado,Cliente aprovado!
+653,Noella Mitchely,38,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+654,Evaleen Pepye,63,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+655,Kalina Wintringham,57,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+656,Tyne Burditt,70,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+657,Taffy Widger,23,Aprovado,Aprovado,Cliente aprovado!
+658,Forest Castelluzzi,26,Aprovado,Aprovado,Cliente aprovado!
+659,Cyndia Smiley,45,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+660,Gusti Grunson,30,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+661,Christy Meech,38,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+662,Amaleta Bobasch,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+663,Tanhya Northeast,59,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+664,Melanie Maass,58,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+665,Cherida Heigho,18,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+666,Johnnie Cuolahan,68,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+667,Benedick Abramovitch,70,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+668,Bibby Mumbey,55,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+669,Deeann Fennell,72,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+670,Vincenty Rushman,65,Aprovado,Aprovado,Cliente aprovado!
+671,Jobi Aggio,37,Aprovado,Aprovado,Cliente aprovado!
+672,Elyn Caddy,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+673,Carolann Wiltsher,32,Aprovado,Aprovado,Cliente aprovado!
+674,Bertie Trillo,52,Aprovado,Aprovado,Cliente aprovado!
+675,Meredithe Lorenzin,31,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+676,Hedwig Padrick,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+677,Consuela Fideler,73,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+678,Flss Dunster,77,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+679,Lucila McCromley,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+680,Margit Marion,57,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+681,Alasdair Middell,66,Aprovado,Aprovado,Cliente aprovado!
+682,Jemmie Ditt,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+683,Perla Lewis,24,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+684,Keelia Demschke,56,Aprovado,Aprovado,Cliente aprovado!
+685,Woodman Dutt,19,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+686,Cortney Nathan,72,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+687,Jemmie Blayney,69,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+688,Malinde Wrefford,37,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+689,Wilek Livingstone,58,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+690,Suki Sibborn,38,Aprovado,Aprovado,Cliente aprovado!
+691,Lavena Murrow,65,Aprovado,Aprovado,Cliente aprovado!
+692,Reggy Danskine,48,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+693,Noelle Niccolls,70,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+694,Binky di Rocca,42,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+695,Kamilah Grob,70,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+696,Tobit Edgehill,22,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+697,Elbertine Hews,69,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+698,Bonnee Gledhill,29,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+699,Danyelle Pendrid,76,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+700,Rodolfo Whyley,37,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+701,Lilllie Shorbrook,19,Aprovado,Aprovado,Cliente aprovado!
+702,Jacquetta Menichino,41,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+703,Dredi Gibbin,72,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+704,Zolly Thomson,33,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+705,Sydney Mc Corley,34,Aprovado,Aprovado,Cliente aprovado!
+706,Adolf Baford,69,Aprovado,Aprovado,Cliente aprovado!
+707,Wright Howis,76,Aprovado,Aprovado,Cliente aprovado!
+708,Wilone Simenon,61,Aprovado,Aprovado,Cliente aprovado!
+709,Gert Trubshawe,30,Aprovado,Aprovado,Cliente aprovado!
+710,Loretta Vines,38,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+711,Judah Conti,66,Aprovado,Aprovado,Cliente aprovado!
+712,Kacy Janusik,72,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+713,Corbett Lane,68,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+714,Marion Grushin,41,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+715,Danni Macellar,80,Aprovado,Aprovado,Cliente aprovado!
+716,Samuele Babbage,18,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+717,Rosemary Blackbourn,22,Aprovado,Aprovado,Cliente aprovado!
+718,Doreen Tixall,51,Aprovado,Aprovado,Cliente aprovado!
+719,Devland Biasioni,49,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+720,Clementia MacCambridge,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+721,Emlyn Casewell,20,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+722,Ursola Heinsh,62,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+723,Sharity Idle,31,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+724,Pacorro Syplus,28,Reprovado,Relacionamento Insuficiente,Cliente possui menos de 6 meses de relacionamento
+725,Lura Brownsea,28,Aprovado,Aprovado,Cliente aprovado!
+726,Wilden Grattage,52,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+727,Rosemarie Duncklee,37,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+728,Carce Perchard,33,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+729,Rayner O'Collopy,76,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+730,Faustine Nerney,31,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+731,Franzen Anthoine,79,Aprovado,Aprovado,Cliente aprovado!
+732,Orrin Heintsch,77,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+733,Tressa Pohlak,29,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+734,Jo-anne Coultar,67,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+735,Gretna Gyde,42,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+736,Essie Dwelly,29,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+737,Winnifred Howles,57,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+738,Malinde Bouldon,45,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+739,Elizabet Yanson,68,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+740,Ninnetta Maguire,35,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+741,Kermy Jayne,73,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+742,Cherilyn Nanni,70,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+743,Delphinia Sambell,45,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+744,Myrna Currie,32,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+745,Rubia Blackbrough,71,Aprovado,Aprovado,Cliente aprovado!
+746,Zebedee Conaghan,45,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+747,Courtnay Rouge,74,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+748,Thomasina Edgeley,20,Aprovado,Aprovado,Cliente aprovado!
+749,Janaya Voisey,41,Aprovado,Aprovado,Cliente aprovado!
+750,Scott Guerin,62,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+751,Burty MacMoyer,53,Aprovado,Aprovado,Cliente aprovado!
+752,Link Zanre,20,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+753,Dun Edgler,39,Aprovado,Aprovado,Cliente aprovado!
+754,Obed Heavens,27,Aprovado,Aprovado,Cliente aprovado!
+755,Jacinthe Mockford,76,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+756,Gan Bumpass,77,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+757,Tabbitha Snape,78,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+758,Bel Rey,23,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+759,Ebba Mc Elory,80,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+760,Cami Delnevo,46,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+761,Domini Hirthe,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+762,Elliott Murrell,56,Aprovado,Aprovado,Cliente aprovado!
+763,Maisey Rhead,63,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+764,Man Straughan,37,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+765,Tom MacLaughlin,63,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+766,Chantalle Arendsen,34,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+767,Silvana Shearmer,47,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+768,Windham Jolley,72,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+769,Isabelle Chitham,50,Aprovado,Aprovado,Cliente aprovado!
+770,Cass Varnes,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+771,Myra Le Leu,55,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+772,Nicol Wordesworth,60,Aprovado,Aprovado,Cliente aprovado!
+773,Tulley MacGorley,64,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+774,Miltie Royden,61,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+775,Patsy Perulli,66,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+776,Josie Cotty,74,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+777,Saree Carlet,74,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+778,Lyssa Blakesley,41,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+779,Suzette Banck,50,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+780,Leann Blasdale,76,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+781,Job Edmondson,64,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+782,Lorine Feavers,55,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+783,Garret Garrioch,54,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+784,Gertruda Huleatt,31,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+785,Beaufort Cleynman,49,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+786,Chen Pimme,24,Aprovado,Aprovado,Cliente aprovado!
+787,Joell Harrison,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+788,Hoebart Rape,38,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+789,Alida Van Hault,18,Aprovado,Aprovado,Cliente aprovado!
+790,Sarine Broderick,20,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+791,Eba Sly,67,Aprovado,Aprovado,Cliente aprovado!
+792,Michael Jotcham,35,Reprovado,Relacionamento Insuficiente,Cliente possui menos de 6 meses de relacionamento
+793,Karon Curado,21,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+794,Monro Barbery,31,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+795,Maddie Diggar,23,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+796,Anetta Marcoolyn,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+797,Lion Seelbach,43,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+798,Eduardo Szymonwicz,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+799,Trumann Stainfield,48,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+800,Caril d'Escoffier,73,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+801,Brenn Haines,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+802,Dougy Lindhe,69,Aprovado,Aprovado,Cliente aprovado!
+803,Nelle Blenkensop,43,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+804,Toddie Aslott,50,Aprovado,Aprovado,Cliente aprovado!
+805,Sadie Blyth,57,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+806,Alix Grantham,70,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+807,Ulberto Denisard,58,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+808,Melinde Morando,61,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+809,Kamila Ingliss,28,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+810,Tory Kenion,49,Aprovado,Aprovado,Cliente aprovado!
+811,Anabal Unsworth,40,Aprovado,Aprovado,Cliente aprovado!
+812,Ignaz Taylerson,70,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+813,Gard Aartsen,24,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+814,Aubree Boys,66,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+815,Odette Hukins,76,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+816,Kriste Russell,37,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+817,Rivi Bellwood,22,Aprovado,Aprovado,Cliente aprovado!
+818,Lita Yuill,59,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+819,Filmore Kittman,45,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+820,Valentine Godman,21,Aprovado,Aprovado,Cliente aprovado!
+821,Myrtie Zamorano,20,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+822,Kriste Stuckow,34,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+823,Chelsey Harm,26,Aprovado,Aprovado,Cliente aprovado!
+824,Sigismundo Voase,36,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+825,Rik Bradley,78,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+826,Ambur Tunder,79,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+827,Cathleen Aynsley,31,Aprovado,Aprovado,Cliente aprovado!
+828,Bobbette Kumar,36,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+829,Kissee Mattia,60,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+830,Ranique Helian,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+831,Allsun Griffith,38,Aprovado,Aprovado,Cliente aprovado!
+832,Marley Parker,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+833,Blanche Spohrmann,33,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+834,Evaleen Corey,32,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+835,Jabez Ghirigori,36,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+836,Marie Knath,32,Aprovado,Aprovado,Cliente aprovado!
+837,Erin Beaufoy,38,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+838,Gusti Oglethorpe,18,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+839,Cherice MacLachlan,33,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+840,Linell Beranek,50,Aprovado,Aprovado,Cliente aprovado!
+841,Sisile Huyche,62,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+842,Parrnell Middle,27,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+843,Franzen Cormack,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+844,Darin Whitmell,48,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+845,Ogdon Dykes,70,Aprovado,Aprovado,Cliente aprovado!
+846,Deni Tadd,28,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+847,Mela Fetherston,18,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+848,Isidoro Hodjetts,60,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+849,Boot Conws,61,Aprovado,Aprovado,Cliente aprovado!
+850,Norry Baudinot,45,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+851,Agnella Asp,36,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+852,Hamlen Neild,24,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+853,Rawley Bride,49,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+854,Jermaine Wylder,70,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+855,Hope Philipeaux,29,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+856,Briggs Spier,59,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+857,Daisy Howe,33,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+858,Tricia Scroggie,67,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+859,Marnie Nettleship,46,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+860,Hasheem Timbridge,36,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+861,Tomas Lawler,64,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+862,Lew Christaeas,61,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+863,Allyn Minci,68,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+864,Winifield Brinsden,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+865,Elsworth Clamp,77,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+866,Marylin Barmby,46,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+867,Ax Morrad,59,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+868,Codi Ikringill,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+869,Margaretta Marchment,71,Aprovado,Aprovado,Cliente aprovado!
+870,Nari Morten,68,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+871,Hussein O'Hanley,71,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+872,Eudora Hannam,66,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+873,Avram Kunath,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+874,Gayel Benson,73,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+875,Katti Reinert,55,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+876,Fairfax Lescop,40,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+877,Annelise Jenner,28,Aprovado,Aprovado,Cliente aprovado!
+878,Elliot Este,78,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+879,Angelina Philo,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+880,Randa Collings,18,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+881,Roby Barrabeale,36,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+882,Catina Johansen,51,Aprovado,Aprovado,Cliente aprovado!
+883,Ania Denisot,29,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+884,Elfrieda Cudbertson,51,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+885,Irma Turfin,38,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+886,Jennine Easseby,37,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+887,Betty Leber,75,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+888,Jeff Ferrieri,41,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+889,Clayton Scotsbrook,79,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+890,Hillel McMeekan,22,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+891,Odessa Gilstoun,72,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+892,Alair Lamberth,65,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+893,Quintus Cuniam,53,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+894,Hort Haslock(e),30,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+895,Renado Doerr,38,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+896,Rocky Sackey,40,Aprovado,Aprovado,Cliente aprovado!
+897,Cheryl Pawley,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+898,Salli Garrison,35,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+899,Ilyse Menelaws,20,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+900,Sanderson Stockley,70,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+901,Burt Barlie,34,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+902,Wheeler Featenby,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+903,Deena Peterkin,41,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+904,Frants Caselli,46,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+905,Cathlene Chiechio,25,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+906,Kali Longland,36,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+907,Tammie Colafate,52,Aprovado,Aprovado,Cliente aprovado!
+908,Rudiger Aingel,38,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+909,Web Binford,30,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+910,Jordan Bonevant,34,Aprovado,Aprovado,Cliente aprovado!
+911,Kippar Jerisch,39,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+912,Clo Ettery,42,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+913,Spense Gavan,56,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+914,Cherish McClarence,74,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+915,Weylin Rolls,31,Aprovado,Aprovado,Cliente aprovado!
+916,Shena Ninnotti,42,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+917,Bran McKeveney,28,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+918,Thurston Meadowcroft,59,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+919,Cherish Fidoe,37,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+920,Vita Telfer,63,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+921,Benjamen Dugall,51,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+922,Armand Parkyn,18,Aprovado,Aprovado,Cliente aprovado!
+923,Carmel Ashton,53,Aprovado,Aprovado,Cliente aprovado!
+924,Shir Oliphand,21,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+925,Ivett Geffcock,40,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+926,Duffy Terrelly,74,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+927,Bartholomeus Kiddle,19,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+928,Ida McMickan,62,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+929,Nils Saltrese,80,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+930,Pierre Marthen,59,Reprovado,Relacionamento Insuficiente,Cliente possui menos de 6 meses de relacionamento
+931,Steffane Voyce,33,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+932,Howey Le Marchand,76,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+933,Orazio Antal,34,Aprovado,Aprovado,Cliente aprovado!
+934,Dodie Andras,44,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+935,Franklyn Crankhorn,41,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+936,Napoleon Stapels,44,Aprovado,Aprovado,Cliente aprovado!
+937,Augustina Sainsberry,60,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+938,Emmalynne Swiffan,23,Aprovado,Aprovado,Cliente aprovado!
+939,Pyotr Starbucke,39,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+940,Merl St Pierre,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+941,Darrick Gethins,66,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+942,Winston Sibray,59,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+943,Gibbie Vedeshkin,42,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+944,Carolann Proby,53,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+945,Daisey Myhan,29,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+946,Ashlie Boutellier,21,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+947,Georgiana Moxted,66,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+948,Danyelle Gascoine,54,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+949,Halsey Brook,63,Aprovado,Aprovado,Cliente aprovado!
+950,Wyndham Sinnie,56,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+951,Archaimbaud Kingzet,70,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+952,Humphrey Frankiewicz,50,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+953,Jelene Attawell,80,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+954,Selena Phaup,75,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+955,Ignatius Eccleshall,61,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+956,Saundra Carneck,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+957,Antoni Weyman,61,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+958,Rog Duckett,65,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+959,Reggie Fleet,49,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+960,Kristina Whitmarsh,42,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+961,Muhammad Terrell,33,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+962,Dom Izzatt,47,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+963,Charmain Botley,27,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+964,Oby Balsellie,58,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+965,Cosimo Lacotte,55,Aprovado,Aprovado,Cliente aprovado!
+966,Burke Kornalik,74,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+967,Morgen Dillistone,28,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+968,Berkly Quartly,29,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+969,Bartlett Cavnor,62,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+970,Ag Bliben,56,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+971,Kathie Boyce,71,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+972,Georgeta McKnockiter,51,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+973,Stacie Ower,44,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+974,Tiphany Quilkin,38,Aprovado,Aprovado,Cliente aprovado!
+975,Bernice Dugald,54,Aprovado,Aprovado,Cliente aprovado!
+976,Nady Presho,55,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+977,Veriee Benesevich,69,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+978,Joel Lethieulier,47,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+979,Barny Petherick,53,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+980,Emlynn Bottrill,62,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+981,Brewster Heynel,31,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+982,Lyda Zorer,18,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+983,Rowan Prydie,65,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+984,Star Pond,52,Aprovado,Aprovado,Cliente aprovado!
+985,Glynnis Sabbatier,29,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+986,Arlene Blinckhorne,50,Aprovado,Aprovado,Cliente aprovado!
+987,Ignacio Bertl,18,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+988,Jakie Clowley,41,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+989,Mariya Rookledge,67,Aprovado,Aprovado,Cliente aprovado!
+990,Pepita Crumbie,78,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+991,Rhianna Orbine,41,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+992,Yuma Perocci,22,Reprovado,Renda Mínima,Cliente possui uma renda mensal abaixo do mínimo exigido
+993,Chiarra Castanie,40,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+994,Guenna Immings,37,Reprovado,Score Insuficiente,Cliente está com um score de crédito insuficiente
+995,Jenni Anselmi,49,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+996,Adler Gagin,48,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+997,Briney Turnor,68,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+998,Leonhard Tattershaw,53,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+999,Frederick Giametti,61,Reprovado,Inadimplência,Cliente atualmente está com inadimplência
+1000,Margery Keary,64,Aprovado,Aprovado,Cliente aprovado!

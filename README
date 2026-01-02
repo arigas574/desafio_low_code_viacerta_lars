@@ -1,0 +1,30 @@
+COMO EXECUTAR O PROJETO:
+
+Para executar meu projeto pelo CMD, peço que compilem antes os arquivos utilizando o comando:
+javac -d out src/Main.java src/politicas/*.java src/projeto/*.java src/util/*.java
+Ou
+javac -d out src/Main.java src/politicas/AnaliseCredito.java src/projeto/Cliente.java src/projeto/ResultadoAnalise.java src/projeto/StatusAnalise.java src/projeto/PoliticaCredito.java src/projeto/MotivoAnalise.java src/util/CsvSaida.java
+Caso o primeiro dê erro.
+
+Após isso, só executar utilizando o comando:
+java -cp out Main
+
+COMO INFORMAR O ARQUIVO DE ENTRADA:
+
+Para informar o arquivo CSV de entrada defini na Main um componente que busca exatamente o nome do arquivo CSV que preciso.
+
+COMO O ARQUIVO DE SAÍDA É GERADO:
+
+Foi criado dentro da classe CsvSaida um método chamado escreverArquivo, que utiliza do BufferedWriter para criar o arquivo de resultados, que é lido no arquivo Main baseado no arquivo ResultadoAnalise trazendo todas as análises para o arquivo.
+
+DECISÕES TÉCNICAS IMPORTANTES:
+
+Para começo, acabei optando por utilizar a ferramento do IntelliJ IDEA para realizar o código em Java, e optei por não utilizar nenhuma biblioteca para ter uma experiência mais desafiadora ainda, mas caso fosse utilizar, seria a Maven.
+Separação de classes por packages.
+Acabei optando por utilizar o Enum ao invés de String para trazer alguns resultados, prática que não havia realizado de forma tão técnica e fiquei muito satisfeito com o resultado.
+Utilizei uma forma automizada de verificação se o cliente seria aprovado ou reprovado na análise de crédito, trabalhando com Ifs com uma técnica que aprendi buscando para realizar o projeto.
+Utilização do Buffered que auxilia muito em leitura e escrita de arquivos grandes.
+Comentários simples pelo código para entender ou se lembrar de informações importantes e que tinha mais dificuldade de lembrar, assim como alguns comentários são para gravar em mente certo tipo de aprendizado que tive enquanto realizava o desafio.
+
+Deixo por fim, juntamente com o código, o arquivo de resultado que foi testado e está funcionando.
+Agradeço a oportunidade de realizar esse desafio e estou ansioso pelo retorno, fico no aguardo! Abraços pessoal.

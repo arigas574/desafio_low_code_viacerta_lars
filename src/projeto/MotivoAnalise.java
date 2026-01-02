@@ -1,5 +1,6 @@
 package projeto;
 
+//enum para os motivos da aprovação ou rejeição
 public enum MotivoAnalise {
     Inadimplencia("Cliente atualmente está com inadimplência"),
     scoreBaixo("Cliente está com um score de crédito insuficiente"),
